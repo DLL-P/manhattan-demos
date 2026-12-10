@@ -1,0 +1,32 @@
+Mirante 360 (demo) - interior decorado: ativos de terceiros
+Todos CC0 (domínio público, uso comercial livre, sem atribuição obrigatória). Crédito dado por cortesia.
+Fonte: Poly Haven (https://polyhaven.com). Baixados em 09/12/2026 de dl.polyhaven.org (gltf e jpg 1k).
+Receita reproduzível: modelos/residencial/cena/interior/fonte/decorado.mjs (gltf-transform 4.x).
+
+Modelos (só os nós usados, simplificados com meshoptimizer, texturas WebP 256-512, meshopt)
+- planta_arvore.glb ..... "Potted Plant 01", Rico Cilliers, CC0, https://polyhaven.com/a/potted_plant_01
+- planta_singonio.glb ... "Potted Plant 02", Rico Cilliers, CC0, https://polyhaven.com/a/potted_plant_02
+- arvore_pachira.glb .... "Pachira Aquatica 01" (uma árvore do conjunto), Rob Tuytel e Rico Cilliers, CC0, https://polyhaven.com/a/pachira_aquatica_01
+- suculenta.glb ......... "Potted Plant 04", James Ray Cock, CC0, https://polyhaven.com/a/potted_plant_04
+- cesto.glb ............. "Wicker Basket 02" (sem a tampa), Kuutti Siitonen, CC0, https://polyhaven.com/a/wicker_basket_02
+- vaso_ceramica_1.glb ... "Ceramic Vase 01", James Ray Cock, CC0, https://polyhaven.com/a/ceramic_vase_01
+- vaso_ceramica_2.glb ... "Ceramic Vase 02", James Ray Cock, CC0, https://polyhaven.com/a/ceramic_vase_02
+- vaso_ceramica_4.glb ... "Ceramic Vase 04", James Ray Cock, CC0, https://polyhaven.com/a/ceramic_vase_04
+- tigela_madeira.glb .... "Wooden Bowl 02", Kuutti Siitonen, CC0, https://polyhaven.com/a/wooden_bowl_02
+- limao.glb ............. "Lemon", Kuutti Siitonen, CC0, https://polyhaven.com/a/lemon
+- pendente_globo.glb .... "Modern Ceiling Lamp 01", James Ray Cock, CC0, https://polyhaven.com/a/modern_ceiling_lamp_01
+- ventilador.glb ........ "Ceiling Fan", Ulan Cabanilla, CC0, https://polyhaven.com/a/ceiling_fan
+
+Texturas (texturas.glb: cor em tons de cinza, tingida pela paleta do estilo, e relevo; WebP 512)
+- madeira ... "Oak Veneer 01", Jenelle van Heerden, CC0, https://polyhaven.com/a/oak_veneer_01
+- feltro .... "Caban", colormass e Rico Cilliers, CC0, https://polyhaven.com/a/caban
+- linho ..... "Rough Linen", colormass e Rico Cilliers, CC0, https://polyhaven.com/a/rough_linen
+- couro ..... "Fabric Leather 02", Rob Tuytel, CC0, https://polyhaven.com/a/fabric_leather_02
+- trico ..... "Knitted Fleece", colormass e Rico Cilliers, CC0, https://polyhaven.com/a/knitted_fleece
+- juta ...... "Hessian 230", colormass e Rico Cilliers, CC0, https://polyhaven.com/a/hessian_230
+- la ........ "Poly Wool Herringbone", colormass e Rico Cilliers, CC0, https://polyhaven.com/a/poly_wool_herringbone
+- marmore ... "Marble 01", Rob Tuytel, CC0, https://polyhaven.com/a/marble_01
+- tijolo .... "Brick Wall 13", Rob Tuytel, CC0, https://polyhaven.com/a/brick_wall_13
+
+O resto (arquitetura, marcenaria, estofados, poltronas, cortinas, louça, luminárias, quadros) é
+procedural, desenhado em código. Os quadros são arte abstrata gerada em canvas (cena/interior/arte.ts).

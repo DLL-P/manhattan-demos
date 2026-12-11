@@ -1,0 +1,17 @@
+Provador de óculos — rostos sintéticos da demonstração (cabeça 3D)
+Origem: geradas por IA para o projeto em 11/12/2026, com OpenAI ImageGen (ferramenta de imagens integrada ao
+Codex; a chamada registra a ferramenta, não a versão exata do modelo). Pessoas fictícias: os retratos de frente
+foram gerados só a partir de texto, sem nenhuma foto de pessoa real como entrada ou referência; as vistas de
+perfil, nuca e topo usaram apenas as imagens sintéticas geradas no mesmo trabalho (declaração do Codex ao CEO).
+Titularidade: pelos Termos de Uso da OpenAI (https://openai.com/policies/terms-of-use), entre o usuário e a
+OpenAI, e na medida permitida pela lei aplicável, a saída pertence ao usuário (o projeto) ou ao cliente
+contratante. Registro completo: docs/referencias/codex/miralva-rostos-origem.md.
+Uso: textura das cabeças 3D do modo demonstração do provador (modelos/otica/provador/cabecas.ts).
+Baixam só quando o provador chega perto da tela (sob demanda, fora do peso de abertura; orcamento.json
+"ativosSobDemanda"). Escala de demonstração: distância pupilar de referência 61 mm (mulher) e 64 mm (homem).
+Na tela: "Rosto sintético (gerado por IA)". Formato: uma linha por arquivo, com a marca de licença.
+
+- atlas-homem.webp — atlas 2×2 (frente, perfil direito, nuca, perfil esquerdo), 1254 px, sha256 c89ced63e17b595423a11decaa2487f01e2d7e963e7338706c100ffa3049dd22 · licença: LicenseRef-Propria
+- atlas-mulher.webp — atlas 2×2 (frente, perfil direito, nuca, perfil esquerdo), 1254 px, sha256 6597cb2cb9a5174a6743441f2c115edd6808bbab4887a59b418d303e72c64871 · licença: LicenseRef-Propria
+- topo-homem.webp — topo da cabeça (coroa), 870 px, sha256 a02e13d8dbe5a44f6dc21b1a12f0e15747b68ea93d3d172308c78f8874622ac1 · licença: LicenseRef-Propria
+- topo-mulher.webp — topo da cabeça (coroa), 870 px, sha256 93aace8fbb55287f5c36907a5d4d360caa506a2bd706b931e541f340f7142557 · licença: LicenseRef-Propria

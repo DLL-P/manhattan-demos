@@ -1,18 +1,20 @@
 Mirante 360 (demo) - comodidades: ativos de terceiros
 Todos CC0 (domínio público, uso comercial livre, sem atribuição obrigatória). Crédito dado por cortesia.
 Fonte: Poly Haven (https://polyhaven.com). Baixados em 09/12/2026 de dl.polyhaven.org.
+Formato: uma linha por arquivo, terminando em "licença: CC0-1.0 | LicenseRef-Propria | OFL-1.1" (o build confere).
 
 Texturas (convertidas para WebP 512, ver cena/comodidades/fonte/texturas.py)
-- deck-cor.webp, deck-normal.webp ........ "Wood Floor", Dimitrios Savva, CC0, https://polyhaven.com/a/wood_floor
-- pastilha-cor.webp, pastilha-normal.webp  "Rounded Square Tiled Wall", Charlotte Baglioni, CC0, https://polyhaven.com/a/rounded_square_tiled_wall
-- piso-cor.webp, piso-normal.webp ........ "Rectangular Paving", Dimitrios Savva, CC0, https://polyhaven.com/a/rectangular_paving
-- grama-cor.webp ......................... "Leafy Grass", Charlotte Baglioni, CC0, https://polyhaven.com/a/leafy_grass
-- emborrachado-cor.webp .................. "Rubber Tiles", Amal Kumar, CC0, https://polyhaven.com/a/rubber_tiles
-- estipe-cor.webp, estipe-normal.webp .... "Palm Tree Bark", Dimitrios Savva e Rico Cilliers, CC0, https://polyhaven.com/a/palm_tree_bark
+- deck-cor.webp, deck-normal.webp ........ "Wood Floor", Dimitrios Savva, https://polyhaven.com/a/wood_floor · licença: CC0-1.0
+- pastilha-cor.webp, pastilha-normal.webp  "Rounded Square Tiled Wall", Charlotte Baglioni, https://polyhaven.com/a/rounded_square_tiled_wall · licença: CC0-1.0
+- piso-cor.webp, piso-normal.webp ........ "Rectangular Paving", Dimitrios Savva, https://polyhaven.com/a/rectangular_paving · licença: CC0-1.0
+- grama-cor.webp ......................... "Leafy Grass", Charlotte Baglioni, https://polyhaven.com/a/leafy_grass · licença: CC0-1.0
+- emborrachado-cor.webp .................. "Rubber Tiles", Amal Kumar, https://polyhaven.com/a/rubber_tiles · licença: CC0-1.0
+- estipe-cor.webp, estipe-normal.webp .... "Palm Tree Bark", Dimitrios Savva e Rico Cilliers, https://polyhaven.com/a/palm_tree_bark · licença: CC0-1.0
 
-Modelos (plantas.glb: uma touceira de cada, simplificada, texturas WebP 512, meshopt; ver cena/comodidades/fonte/plantas.mjs)
-- nó "samambaia" ... "Fern 02", Rob Tuytel e Rico Cilliers, CC0, https://polyhaven.com/a/fern_02
-- nó "anturio" ..... "Anthurium Botany 01", Rob Tuytel e Rico Cilliers, CC0, https://polyhaven.com/a/anthurium_botany_01
-- nó "calateia" .... "Calathea Orbifolia 01", Rob Tuytel e Rico Cilliers, CC0, https://polyhaven.com/a/calathea_orbifolia_01
+Modelos
+- plantas.glb: uma touceira de cada, simplificada, texturas WebP 512, meshopt (ver cena/comodidades/fonte/plantas.mjs) · licença: CC0-1.0
+  - nó "samambaia" ... "Fern 02", Rob Tuytel e Rico Cilliers, https://polyhaven.com/a/fern_02 · licença: CC0-1.0
+  - nó "anturio" ..... "Anthurium Botany 01", Rob Tuytel e Rico Cilliers, https://polyhaven.com/a/anthurium_botany_01 · licença: CC0-1.0
+  - nó "calateia" .... "Calathea Orbifolia 01", Rob Tuytel e Rico Cilliers, https://polyhaven.com/a/calathea_orbifolia_01 · licença: CC0-1.0
 
 O resto (torre, mobiliário, equipamentos, palmeiras, restinga, água) é procedural, desenhado em código.

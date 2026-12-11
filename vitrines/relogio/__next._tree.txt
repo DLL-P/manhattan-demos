@@ -1,10 +1,10 @@
-:HL["./_next/static/chunks/0gd1fk98zbntw.css","style"]
+:HL["./_next/static/chunks/39_0w0vyb8xux.css","style"]
 :HC["/",""]
 :HL["./_next/static/chunks/1hlub3e43o-y-.css","style"]
-:HL["./_next/static/chunks/1p9nfi09gyu9k.css","style"]
 :HL["./_next/static/chunks/3di2c33adrj56.css","style"]
+:HL["./_next/static/chunks/20bqzsw9vg07y.css","style"]
 :HL["./_next/static/chunks/1hgxfk97t4aq2.css","style"]
-:HL["./_next/static/chunks/2jdb6rvro8yvy.css","style"]
+:HL["./_next/static/chunks/3hnxcr29vldjv.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"relogio","h":96,"c":"$Q2"}]]
-0:{"b":"T4T5neJyBdtEs31wVdNfJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gCJfzSE7lYuTRq0RzP43E","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

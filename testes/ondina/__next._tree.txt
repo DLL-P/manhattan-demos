@@ -1,0 +1,9 @@
+:HL["./_next/static/chunks/39_0w0vyb8xux.css","style"]
+:HC["/",""]
+:HL["./_next/static/chunks/2i4diru2asyuz.css","style"]
+:HL["./_next/static/chunks/1jeemxo4a2q77.css","style"]
+:HL["./previas/lite.webp","image"]
+:HL["./previas/pro.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"ondina","h":96,"c":"$Q2"}]]
+0:{"b":"LlZv8IIId0L0PyTCywaQ3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

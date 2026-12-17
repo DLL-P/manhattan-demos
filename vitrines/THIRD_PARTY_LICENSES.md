@@ -1,4 +1,4 @@
-# Licenças de terceiros — Miralva, Frasco, Meridiano, Mirante
+# Licenças de terceiros — Ondina, Miralva, Frasco, Meridiano, Mirante
 
 Gerado no build por `scripts/checagens/licencas.mjs`. Não edite à mão.
 
@@ -104,10 +104,10 @@ de mudar o uso.
 
 ## Fontes (SIL Open Font License 1.1)
 
+- Fonte Italiana — Santiago Orozco — SIL OFL 1.1 — https://fonts.google.com/specimen/Italiana
 - Fonte Manrope — Mikhail Sharanda — SIL OFL 1.1 — https://github.com/sharanda/manrope
 - Fonte Instrument Serif — Instrument — SIL OFL 1.1 — https://github.com/Instrument/instrument-serif
 - Fonte Inter — Rasmus Andersson — SIL OFL 1.1 — https://github.com/rsms/inter
-- Fonte Italiana — Santiago Orozco — SIL OFL 1.1 — https://fonts.google.com/specimen/Italiana
 - Fonte Cormorant Garamond — Christian Thalmann — SIL OFL 1.1 — https://fonts.google.com/specimen/Cormorant+Garamond
 - pacote @fontsource-variable/cormorant-garamond@5.3.1 — OFL-1.1
 - pacote @fontsource-variable/inter@5.3.1 — OFL-1.1
